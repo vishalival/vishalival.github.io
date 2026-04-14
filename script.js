@@ -117,12 +117,32 @@ document.addEventListener('DOMContentLoaded', () => {
     "AWS": "#FF9900",
     "YOLOv8": "#33CA7F",
     "DeepSORT": "#06c4e2",
-    "Roboflow": "#8a06e2"
+    "Roboflow": "#8a06e2",
+    "Next.js": "#000000",
+    "TypeScript": "#3178C6",
+    "Tailwind CSS": "#06B6D4",
+    "Prisma": "#2D3748",
+    "Framer Motion": "#E836B0",
+    "Zustand": "#453F39",
+    "shadcn/ui": "#18181B"
   };
 
   const TEXT_LIMIT = 150;
 
   const projects = [
+    {
+      imgSrc: "images/darcmind.png",
+      title: "DarcMind - DM Campaign Dashboard",
+      text: "A hackathon-winning Dungeons & Dragons Dungeon Master operating system for campaign management and live session planning. Built as a premium full-stack web dashboard with a dark fantasy + modern productivity aesthetic.",
+      text2: "Features 8 interconnected modules: Session Planner with structured beats and contingency branches, Story Timeline for tracking narrative arcs and subplots, NPC Tracker with rich profiles and relationship mapping, Secrets & Goals engine with DM-only visibility layers, Campaign Journal, Party/Character Hub, and Magic Item Wishlists. Cross-links all entities for a true campaign brain experience.",
+      badges: ["Next.js", "TypeScript", "Tailwind CSS", "Prisma", "Framer Motion", "Zustand", "shadcn/ui"],
+      buttonText: "Project",
+      buttonDisabled: false,
+      buttonLink: "https://github.com/vishalival/dnd-dashboard",
+      columnClass: "col-lg-4",
+      categories: ["Full-Stack Web Development", "Product Design", "Dashboard", "UI/UX"],
+      hackathonWinner: true
+    },
     {
       imgSrc: "images/taco.jpeg",
       title: "Controller-Pilot Voice Communication and Intent Monitoring for Future Aviation Systems Safety",
@@ -296,6 +316,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
       const cardBodyDiv = document.createElement('div');
       cardBodyDiv.className = 'card-body d-flex flex-column';
+
+      // Hackathon winner badge
+      if (project.hackathonWinner) {
+        const winnerBadge = document.createElement('div');
+        winnerBadge.className = 'hackathon-winner-badge';
+        winnerBadge.innerHTML = '\u{1F3C6} Hackathon Winner';
+        cardBodyDiv.appendChild(winnerBadge);
+      }
 
       const h5 = document.createElement('h5');
       h5.className = 'card-title';
