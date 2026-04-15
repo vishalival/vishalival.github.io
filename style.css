@@ -474,6 +474,24 @@ code {
     transition: all 0.3s ease;
 }
 
+/* ---- Hackathon Winner Badge ---- */
+.hackathon-winner-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, #C9A84C, #F0D060);
+    color: #1a1a2e;
+    font-weight: 600;
+    font-size: 0.85em;
+    padding: 4px 12px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+}
+
+body.dark-mode .hackathon-winner-badge {
+    background: linear-gradient(135deg, #C9A84C, #F0D060);
+    color: #1a1a2e;
+}
+
 /* ---- Read More button ---- */
 .read-more-btn {
     color: #7C238C;
